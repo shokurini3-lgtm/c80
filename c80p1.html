@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <title>javascript</title>
+    </head>
+    <body>
+        <h2>javascript class</h2>
+        <p>how to use a javascript class</p>
+        <p id="student1"></p>
+        <p id="student2"></p>
+        <script>
+            // creating a class
+            class student {
+                constructor(name,year){
+                    this.name = name;
+                    this.year = year;
+                }
+                // creating age method for class student
+                age(){
+                    let date = new Date();
+                    return date.getFullYear() - this.year;
+                }
+            }
+            // use student class with two objects
+            student1 = new student("Riya", 2012)
+            document.getElementById("student1").innerHTML = 
+            "my name is " + student1.name + ". I am born in " + student1.year + ". and my age is " + student1.age();
+
+             student2 = new student("karl", 2014)
+            document.getElementById("student2").innerHTML = 
+            "my name is " + student2.name + ". I am born in " + student2.year + ". and my age is " + student2.age();
+
+        </script>
+
+        </script>
+    </body>
+</html>
